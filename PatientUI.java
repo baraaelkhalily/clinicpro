@@ -1,0 +1,9 @@
+package Ul__boundary_;
+
+import Application_service__control_.AppointmentService__PatientService__ClinicDataService__MedicalService;
+
+public class PatientUI {
+	public ClinicProUIFacade _aPatientUI;
+	public AppointmentService__PatientService__ClinicDataService__MedicalService _uses;
+	public AdminUI _unnamed_AdminUI_;
+}

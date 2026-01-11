@@ -1,0 +1,23 @@
+public class ClinicProApp {
+
+    static String username = "patient";
+    static String password = "baraa";
+
+    static boolean login(String u, String p) {
+        return u.equals(username) && p.equals(password);
+    }
+
+    static void bookAppointment(String patient, String doctor, String date) {
+        System.out.println(patient);
+        System.out.println(doctor);
+        System.out.println(date);
+    }
+
+    public static void main(String[] args) {
+
+        if (login("patient", "baraa")) {
+            bookAppointment("Amera", "Dr. leen", "13-1-2026");
+        }
+
+    }
+}

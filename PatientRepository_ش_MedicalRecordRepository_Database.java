@@ -1,0 +1,7 @@
+package persistence__database;
+
+import Domain_model__entity_.Patient_Appointment_Doctor_MedicalRecord_ClinicData;
+
+public class PatientRepository_ش_MedicalRecordRepository_Database {
+	public Patient_Appointment_Doctor_MedicalRecord_ClinicData _stored_in;
+}

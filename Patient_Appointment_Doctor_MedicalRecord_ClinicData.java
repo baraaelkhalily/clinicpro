@@ -1,0 +1,9 @@
+package Domain_model__entity_;
+
+import Application_service__control_.AppointmentService__PatientService__ClinicDataService__MedicalService;
+import persistence__database.PatientRepository_ش_MedicalRecordRepository_Database;
+
+public class Patient_Appointment_Doctor_MedicalRecord_ClinicData {
+	public AppointmentService__PatientService__ClinicDataService__MedicalService _manages;
+	public PatientRepository_ش_MedicalRecordRepository_Database _stored_in;
+}

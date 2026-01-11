@@ -1,0 +1,9 @@
+package Application_service__control_;
+
+import Ul__boundary_.PatientUI;
+import Domain_model__entity_.Patient_Appointment_Doctor_MedicalRecord_ClinicData;
+
+public class AppointmentService__PatientService__ClinicDataService__MedicalService {
+	public PatientUI _uses;
+	public Patient_Appointment_Doctor_MedicalRecord_ClinicData _manages;
+}
