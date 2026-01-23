@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class ClinicProApp {
 
     static String username = "patient";
@@ -7,17 +9,53 @@ public class ClinicProApp {
         return u.equals(username) && p.equals(password);
     }
 
-    static void bookAppointment(String patient, String doctor, String date) {
-        System.out.println(patient);
-        System.out.println(doctor);
-        System.out.println(date);
+    static void bookAppointment(Scanner input) {
+        input.nextLine();
+
+        System.out.print("Enter patient name: ");
+        String patient = input.nextLine();
+
+        System.out.print("Enter doctor name: ");
+        String doctor = input.nextLine();
+
+        System.out.print("Enter date (dd-mm-yyyy): ");
+        String date = input.nextLine();
+
+        System.out.println("Appointment booked ");
+        System.out.println("Patient: " + patient);
+        System.out.println("Doctor: " + doctor);
+        System.out.println("Date: " + date);
     }
 
     public static void main(String[] args) {
 
-        if (login("patient", "baraa")) {
-            bookAppointment("Amera", "Dr. leen", "13-1-2026");
-        }
+        Scanner input = new Scanner(System.in);
 
+        System.out.println("=== ClinicPro System ===");
+
+        System.out.print("Username: ");
+        String u = input.nextLine();
+
+        System.out.print("Password: ");
+        String p = input.nextLine();
+
+        if (login(u, p)) {
+            System.out.println("Login Success");
+
+            System.out.println("1. Book Appointment");
+            System.out.println("2. Exit");
+            System.out.print("Choose: ");
+            int choice = input.nextInt();
+
+            if (choice == 1) {
+                bookAppointment(input);
+            } else {
+                System.out.println("Goodbye.");
+            }
+
+        } else {
+            System.out.println("Login Failed");
+        }
     }
 }
+
